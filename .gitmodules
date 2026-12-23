@@ -1,0 +1,3 @@
+[submodule "trail-benchmark"]
+	path = trail-benchmark
+	url = ./trail-benchmark

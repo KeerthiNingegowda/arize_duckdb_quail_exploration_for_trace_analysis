@@ -1,15 +1,33 @@
 # arize_duckdb_exploration_for_trace_analysis
 
-A quick exploration of duckdb to analyze traces for agents
+A quick exploration of DuckDB, Arize Phoenix and Quail for analyzing agent traces.
 
-This repo consists of exploration of duckdb as a tooling option for analyzing traces from agents. Additionally, also covers some fundamental concepts related to this analytical database
+## Motivation
 
-Official documentation can be found at - https://duckdb.org/docs/2.0/
 
-## Fundamentals
 
-### Setup
+
+## Dataset used for analysis
+
+TRAIL(Trace Reasoning and Agentic Issue Localization) benchmark dataset. More info cna be found at - https://github.com/patronus-ai/trail-benchmark . Huge thanks to authors for making it opensource
+
+Download the dataset
 ```
-uv add duckdb
+git clone --depth 1 https://github.com/patronus-ai/trail-benchmark.git
+```
+
+Note:- The above download is a git folder and for the purposes of this exploration it has been nested as a git submodule. I have no plans of updataing this folder going forward
+
+Add to your working git repo using 
+```
+git submodule add ./trail-benchmark
+```
+
+## Setup
+
+Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
+
+```
+uv sync
 ```
 
